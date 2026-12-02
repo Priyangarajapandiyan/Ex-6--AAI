@@ -2,6 +2,7 @@
 <H3>REGISTER NO: 212223230161</H3>
 <H3>EX. NO.6</H3>
 <H3>DATE: 2-12-2025</H3>
+
 <H1 ALIGN =CENTER>Implementation of Semantic ANalysis</H1>
 <h3>Aim:</h3>
 To perform Parts of speech identification and Synonym using Natural Language Processing (NLP) techniques.
