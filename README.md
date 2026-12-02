@@ -46,3 +46,12 @@ for word in words:
 			if lemma . antonyms():
 				antonyms . append ( lemma. antonyms ( ) [0] . name ( ) )
 # Print the synonyms and antonyms
+```
+
+## <H3>Output</H3>
+
+![alt text](image.png)
+
+## <H3>Result:</H3>
+Thus ,the program to perform the Parts of Speech identification and Synonymis executed sucessfully.
+
